@@ -1,7 +1,7 @@
 <x-app-layout>
     <x-slot name="header">
         <h2 class="text-xl font-semibold leading-tight text-gray-800">
-            Manajemen Jenis Sampah
+            Manajemen Data Sampah
         </h2>
     </x-slot>
 
@@ -29,7 +29,7 @@
                                     </svg>
                                 </div>
                                 <div class="mt-3 text-center sm:ml-4 sm:mt-0 sm:text-left">
-                                    <h3 class="text-base font-semibold leading-6 text-gray-900" id="modal-title">Hapus Jenis Sampah</h3>
+                                    <h3 class="text-base font-semibold leading-6 text-gray-900" id="modal-title">Hapus Data Sampah</h3>
                                     <div class="mt-2">
                                         <p class="text-sm text-gray-500">Apakah Anda yakin ingin menghapus data ini? Peringatan: Menghapus ini mungkin gagal jika sudah terkait dengan transaksi.</p>
                                     </div>
@@ -56,9 +56,9 @@
             <div class="mx-auto max-w-7xl sm:px-6 lg:px-8">
                 <div class="overflow-hidden bg-white shadow-sm sm:rounded-lg">
                     <div class="flex items-center justify-between rounded-t-lg border-b border-gray-200 bg-green-600 px-6 py-4">
-                        <h3 class="text-lg font-semibold text-white">Daftar Jenis Sampah</h3>
+                        <h3 class="text-lg font-semibold text-white">Daftar Data Sampah</h3>
                         <a href="{{ route('admin.jenis-sampah.create') }}" class="rounded-md bg-white px-4 py-2 text-sm font-medium text-green-600 shadow-sm hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-offset-2">
-                            Tambah Jenis Sampah
+                            Tambah Data Sampah
                         </a>
                     </div>
 
@@ -94,7 +94,7 @@
                                         </tr>
                                     @empty
                                         <tr>
-                                            <td colspan="5" class="whitespace-nowrap px-6 py-4 text-center text-sm text-gray-500">Data jenis sampah tidak ditemukan.</td>
+                                            <td colspan="5" class="whitespace-nowrap px-6 py-4 text-center text-sm text-gray-500">Data sampah tidak ditemukan.</td>
                                         </tr>
                                     @endforelse
                                 </tbody>
